@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# State and lock files
+data/
+
+# Environment and configuration files (keep samples only)
+.env
+.env.local
+.env.*.local
+sites.json
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Debug
+npm-debug.log*

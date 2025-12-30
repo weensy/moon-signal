@@ -1,0 +1,12 @@
+[
+  {
+    "id": "example-site",
+    "name": "Example Site",
+    "url": "https://example.com/page-to-monitor",
+    "webhookUrl": "https://hooks.slack.com/services/YOUR/SITE/WEBHOOK",
+    "selectors": {
+      "title": [".title1", "title2"],
+      "status": [".event", ".no_event"]
+    }
+  }
+]

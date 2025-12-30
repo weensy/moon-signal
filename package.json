@@ -1,0 +1,25 @@
+{
+    "name": "moon-signal",
+    "version": "1.0.0",
+    "description": "Site change monitoring bot using Playwright",
+    "type": "module",
+    "main": "src/monitor.js",
+    "scripts": {
+        "start": "node src/monitor.js",
+        "install:browser": "npx playwright install chromium"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "playwright": "^1.40.0"
+    },
+    "keywords": [
+        "monitoring",
+        "playwright",
+        "scraping",
+        "webhook"
+    ],
+    "license": "MIT"
+}
